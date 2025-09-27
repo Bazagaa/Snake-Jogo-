@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snake — Premium</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Premium fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">Snake<span class="dot">.</span></div>
+      <div class="hud">
+        <div class="score">Score <span id="score">0</span></div>
+        <div class="high">High <span id="high">0</span></div>
+      </div>
+    </header>
+
+    <section class="game-stage">
+      <canvas id="game" width="600" height="600" aria-label="Campo do jogo"></canvas>
+
+      <div id="ui-overlay" class="overlay" aria-hidden="false">
+        <div class="panel" id="panel">
+          <!-- painel inicial será injetado via JS ("Pressione qualquer tecla para iniciar") -->
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">Feito com atenção — versão premium</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

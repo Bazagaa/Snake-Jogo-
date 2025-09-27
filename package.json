@@ -1,0 +1,18 @@
+{
+  "name": "snake-cobrinha-web",
+  "version": "1.0.0",
+  "description": "Jogo Snake (cobrinha) em HTML/CSS/JS",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8000 --quiet",
+    "build": "echo \"No build step\""
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "howler": "^2.2.3"
+  }
+}
